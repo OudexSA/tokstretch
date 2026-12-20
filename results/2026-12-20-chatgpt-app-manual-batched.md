@@ -1,4 +1,4 @@
-**ChatGPT app (manual, batched)** - 2026-12-20
+**ChatGPT app (GPT-6.3 Astra, maximum; batched)** - 2026-12-20
 
 | | Without | Lite | Full |
 |---|---|---|---|

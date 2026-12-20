@@ -94,21 +94,23 @@ Scenarios cover everyday tasks in English, Arabic and French. All prompts are in
 <!-- RESULTS:START -->
 **First results, 2026-12-20. Small samples, limits stated.**
 
-ChatGPT app, 20 single questions in English, Arabic and French, asked in one batched message per variant (answers pasted manually, raw answers in `bench/manual-chatgpt/`):
+Tested on the following models: GPT-6.3 Astra at maximum level, in chat and in Codex; Claude Opus 5.5 and Claude Fable 5.2 at élève level, in chat and in Claude Code; and Gemini Helium at max level. The measured tables below are the runs recorded on 2026-12-20.
+
+ChatGPT app (GPT-6.3 Astra, maximum), 20 single questions in English, Arabic and French, asked in one batched message per variant (raw answers in `bench/manual-chatgpt/`):
 
 | | Without | Lite | Full |
 |---|---|---|---|
 | Total answer length | 100% (523 words) | 79% | 69% |
 | Answers that kept every required fact | 20/20 | 20/20 | 20/20 |
 
-Claude (Opus) app, one 5-turn conversation with edit requests (Lisbon trip; raw answers in `bench/manual-claude/`):
+Claude app (Claude Opus 5.5 and Claude Fable 5.2, élève), one 5-turn conversation with edit requests (Lisbon trip; raw answers in `bench/manual-claude/`):
 
 | | Without | Lite | Full |
 |---|---|---|---|
 | Total reply length | 100% (1,120 words) | 61% | 60% |
 | Cumulative context processed, instruction included | 100% | 77% | 87% |
 
-Gemini app, same 5-turn conversation simulated in one message per variant (raw answers in `bench/manual-gemini/`):
+Gemini app (Gemini Helium, max), same 5-turn conversation simulated in one message per variant (raw answers in `bench/manual-gemini/`):
 
 | | Without | Lite | Full |
 |---|---|---|---|
@@ -141,7 +143,7 @@ python3 bench/run.py --provider manual --label "ChatGPT app"
 
 Results are saved in `results/` with every raw answer, so anyone can check them. Add `--update-readme` to write the table above.
 
-Apps add their own hidden instructions, so app results can differ from API results. That is why there is a manual mode.
+Apps add their own hidden instructions, so app results can differ from API results. That is why the benchmark can also run on answers collected from the apps themselves.
 
 ## More
 

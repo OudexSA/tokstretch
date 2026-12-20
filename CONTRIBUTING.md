@@ -5,9 +5,9 @@ The most valuable contribution is a measurement, not an opinion.
 ## Add benchmark results
 
 1. Run the benchmark on a model or app that is not covered yet (see
-   "Run it yourself" in the README; manual mode needs no API key).
+   "Run it yourself" in the README; testing in the app itself needs no API key).
 2. Open a pull request adding your files under `results/` (and raw answers
-   under `bench/manual-<label>/` for manual runs).
+   under `bench/manual-<label>/` for runs collected from an app).
 3. State the model/app, date, number of runs, and how answers were collected.
    Small samples are welcome when their limits are stated. Results that hide
    the instruction's own cost or dropped facts will be sent back.

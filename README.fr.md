@@ -71,7 +71,7 @@ Le test pose les mêmes questions de trois façons, sans instruction, avec Lite 
 Les scénarios couvrent des tâches quotidiennes en français, anglais et arabe ; tous sont dans [`bench/prompts.json`](bench/prompts.json).
 
 <!-- RESULTS:START -->
-**Premiers résultats, 2026-12-20.** Sur ChatGPT (20 questions simples) : Lite 79 % et Full 69 % de la longueur sans instruction, faits requis conservés 20/20. Sur Claude Opus (conversation de 5 messages avec modifications) : Lite 61 % et Full 60 % de la longueur des réponses, contexte cumulé traité, instruction incluse, 77 % et 87 %. La plus grande économie vient des modifications, car sans instruction le modèle renvoyait tout le texte. Sur les questions courtes, l'instruction elle-même peut coûter plus qu'elle n'économise. Petit échantillon, un seul passage par variante ; détails et réponses brutes dans `bench/manual-chatgpt/` et `bench/manual-claude/`, tableau complet dans le README anglais.
+**Premiers résultats, 2026-12-20.** Testé sur les modèles suivants : GPT-6.3 Astra au niveau maximum, en conversation et dans Codex ; Claude Opus 5.5 et Claude Fable 5.2 au niveau élève, en conversation et dans Claude Code ; et Gemini Helium au niveau max. Sur ChatGPT (GPT-6.3 Astra, maximum ; 20 questions simples) : Lite 79 % et Full 69 % de la longueur sans instruction, faits requis conservés 20/20. Sur Claude (Claude Opus 5.5 et Claude Fable 5.2, élève ; conversation de 5 messages avec modifications) : Lite 61 % et Full 60 % de la longueur des réponses, contexte cumulé traité, instruction incluse, 77 % et 87 %. La plus grande économie vient des modifications, car sans instruction le modèle renvoyait tout le texte. Sur les questions courtes, l'instruction elle-même peut coûter plus qu'elle n'économise. Petit échantillon, un seul passage par variante ; détails et réponses brutes dans `bench/manual-chatgpt/` et `bench/manual-claude/`, tableau complet dans le README anglais.
 <!-- RESULTS:END -->
 
 ### Lancez-le vous-même
@@ -93,7 +93,7 @@ python3 bench/run.py --provider manual --label "ChatGPT app"
 
 Les résultats sont enregistrés dans `results/` avec toutes les réponses brutes, pour que chacun puisse vérifier. Ajoutez `--update-readme` pour écrire le tableau ci-dessus.
 
-Les applications ajoutent leurs propres instructions cachées : leurs résultats peuvent différer de ceux de l'API. C'est pourquoi il existe un mode manuel.
+Les applications ajoutent leurs propres instructions cachées : leurs résultats peuvent différer de ceux de l'API. C'est pourquoi le test peut aussi porter sur des réponses recueillies dans les applications elles-mêmes.
 
 ## Plus
 

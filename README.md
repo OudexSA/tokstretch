@@ -1,0 +1,137 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Make It Last — One paste. Less filler in every AI answer." width="100%">
+
+# Make It Last
+
+**One paste. Less filler in every AI answer. Measured, with the trade-offs shown.**
+
+Works with ChatGPT, Claude, Gemini and any AI that accepts custom instructions.
+English · [العربية](README.ar.md) · [Français](README.fr.md)
+
+</div>
+
+---
+
+## The problem
+
+A large part of every AI answer is filler: a greeting, praise for your question, your question repeated back, a closing summary, an offer to help more. Ask for one fix and you get the whole text again. In a long chat, every one of those replies is processed again with each new message.
+
+## The fix: one instruction, pasted once
+
+**Lite** (about 55 words, recommended to start):
+
+```
+Answer directly: no greeting, flattery, restating my question or closing summary. Match length to the question: 1-3 sentences for simple ones, full detail without filler for complex ones. When I ask for a change, return only the changed part. Never drop a fact, step or safety warning I need just to be shorter.
+```
+
+**Full** (about 150 words, more rules for heavy users): [instructions/en.md](instructions/en.md)
+
+Also in [Arabic](instructions/ar.md) and [French](instructions/fr.md).
+
+The last sentence is the **quality guard**. An answer that is too short makes you ask again, and that follow-up costs more than the filler it saved. So the goal is to cut filler, never steps or facts.
+
+## Where to paste it
+
+Menu names change between app versions; look for these settings.
+
+| App | Where |
+|---|---|
+| **ChatGPT** | Settings → Personalization → Custom instructions |
+| **Claude** | Settings → your profile preferences. Or zip the [`skill/make-it-last/`](skill/make-it-last/) folder and upload it as a skill |
+| **Gemini** | Create a Gem and paste the text as its instructions |
+| **Any other AI** | Paste it at the start of a chat |
+
+## What it saves, and what it doesn't
+
+**It helps when:**
+
+- **Your plan counts compute or tokens**, not a fixed number of messages. Shorter replies mean less work per message.
+- **Your chats are long.** In most apps, each new message is processed together with the whole chat before it. In a 10-message chat, filler added to each reply is generated 10 times, then sent back with later messages 45 more times (9 + 8 + ... + 1). Cutting it, and starting fresh with the [handoff prompt](instructions/en.md#3-fresh-start-paste-when-a-chat-gets-long) when a chat gets long, is where most of the saving is.
+- **You ask for edits.** "Return only the changed part" avoids receiving the full text again.
+
+**It does not help when:**
+
+- **Your plan counts messages.** A short reply still counts as one message.
+- **The question is tiny.** The instruction itself is sent with every message. On a one-line question, it can cost more than it saves. That is why the Lite version exists, and why the benchmark counts the instruction's own cost.
+- **You need depth.** Write "more" or "explain" and the instruction steps aside.
+
+Each company decides how usage is counted, and the rules change often. Nobody outside these companies can promise an exact number of extra messages.
+
+## Measured, not claimed
+
+The benchmark asks the same prompts three ways, without instruction, with Lite and with Full, and reports:
+
+- **Answer length**, in words, and in API tokens when available.
+- **The instruction's own cost**, counted in the total processed.
+- **Conversations of 4-5 messages** with edit requests, measuring cumulative context.
+- **Facts kept:** each answer must still contain what it must contain, including safety warnings. A missing fact is counted as a failure, because the user would have to ask again.
+
+Scenarios cover everyday tasks in English, Arabic and French. All prompts are in [`bench/prompts.json`](bench/prompts.json).
+
+<!-- RESULTS:START -->
+**First results, 2026-12-20. Small samples, limits stated.**
+
+ChatGPT app, 20 single questions in English, Arabic and French, asked in one batched message per variant (answers pasted manually, raw answers in `bench/manual-chatgpt/`):
+
+| | Without | Lite | Full |
+|---|---|---|---|
+| Total answer length | 100% (523 words) | 79% | 69% |
+| Answers that kept every required fact | 20/20 | 20/20 | 20/20 |
+
+Claude (Opus) app, one 5-turn conversation with edit requests (Lisbon trip; raw answers in `bench/manual-claude/`):
+
+| | Without | Lite | Full |
+|---|---|---|---|
+| Total reply length | 100% (1,120 words) | 61% | 60% |
+| Cumulative context processed, instruction included | 100% | 77% | 87% |
+
+Gemini app, same 5-turn conversation simulated in one message per variant (raw answers in `bench/manual-gemini/`):
+
+| | Without | Lite | Full |
+|---|---|---|---|
+| Total reply length | 100% (995 words) | 57% | 42% |
+| Cumulative context processed, instruction included | 100% | 68% | 66% |
+
+What this does and does not show:
+
+- The instruction shortens answers, and the biggest saving is on edits: without it, the model re-sent the whole plan twice (258 and 284 words); with Lite, the same edits cost 95 and 50 words.
+- On short single questions, the instruction's own size (Lite about 53 words, Full about 153) can cost more than it saves if it is counted with every message. Lite wins overall; Full only pays off in long, edit-heavy chats.
+- One run per variant, batched questions for ChatGPT, one conversation for Claude, one simulated conversation for Gemini. Treat these as a first signal, not a guarantee. Run the benchmark on your model and open a pull request with your results.
+<!-- RESULTS:END -->
+
+### Run it yourself
+
+With an API key (only the Python standard library is needed):
+
+```bash
+export ANTHROPIC_API_KEY=...   # or OPENAI_API_KEY / GEMINI_API_KEY
+python3 bench/run.py --provider anthropic --model <model-name> --runs 3
+```
+
+Without a key, straight from the app you use every day:
+
+```bash
+python3 bench/run.py --provider manual --init-manual   # creates empty answer files and a HOW-TO
+# paste the app's answers into bench/manual/ (empty files are skipped, start with a few)
+python3 bench/run.py --provider manual --label "ChatGPT app"
+```
+
+Results are saved in `results/` with every raw answer, so anyone can check them. Add `--update-readme` to write the table above.
+
+Apps add their own hidden instructions, so app results can differ from API results. That is why there is a manual mode.
+
+## More
+
+- **[8 habits](HABITS.md)** that cut waste on your side: new topic, new chat; edit instead of correcting; ask only for the part you need.
+- **Fresh start prompt:** a handoff note of under 150 words with goal, confirmed facts, rejected options and next step. [Here](instructions/en.md#3-fresh-start-paste-when-a-chat-gets-long).
+
+## Contribute
+
+- Ran the benchmark on another model or app? Open a pull request with your file from `results/`.
+- Found a wording that saves more without losing facts? Open an issue with before/after answers.
+- Translations into more languages are welcome.
+
+## License
+
+MIT

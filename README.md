@@ -4,7 +4,10 @@
 
 # Tokstretch
 
-“You've hit your usage limit. Come back in a few hours.” If you're sick of that message, the problem isn't your questions — it's the length of the answers: in a 10-message chat, the filler in every reply is resent 45 times, which is why your quota runs dry so fast. Tokstretch cuts the filler at the source with one set of instructions you paste once and forget, so every answer matches the size of the question: no greeting, no restating, no closing summary, and no fact or warning dropped. The results are measured and published, including where it doesn't help.
+"You've reached your usage limit"<br>
+"You've hit your limit"
+
+Everyone who uses AI models knows this message. Part of the reason for it is that answers carry a lot of filler: the same information repeated, and what was already said restated in other words. In a long conversation, that filler is resent with every new message, eating into your quota again and again. I wrote Tokstretch to get rid of it: short instructions you paste once into your assistant's settings, or give your assistant the link to this repository and ask it to apply them, so it answers directly and to the size of the question, without dropping any fact or warning. I tried them and measured the effect; the results are published below, in numbers.
 
 Works with ChatGPT, Claude, Gemini and any AI that accepts custom instructions.
 English · [العربية](README.ar.md) · [Français](README.fr.md)

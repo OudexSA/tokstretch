@@ -4,7 +4,10 @@
 
 # Tokstretch
 
-« Vous avez atteint votre limite d'utilisation. Revenez dans quelques heures. » Si ce message vous exaspère, le problème ne vient pas de vos questions, mais de la longueur des réponses : dans une conversation de 10 messages, le remplissage de chaque réponse est renvoyé 45 fois, et c'est pour cela que votre quota s'épuise si vite. Tokstretch coupe le remplissage à la source, avec des instructions que vous collez une fois puis oubliez : chaque réponse est à la mesure de la question, sans salutation, sans répétition, sans résumé final, et sans perdre ni information ni avertissement. Les résultats sont mesurés et publiés, y compris là où il n'aide pas.
+«Vous avez atteint votre limite d'utilisation»<br>
+«Vous avez atteint votre limite»
+
+Tous ceux qui utilisent des modèles d'IA connaissent ce message. Une partie de la raison tient à ce que les réponses contiennent beaucoup de remplissage : les mêmes informations répétées, et ce qui a déjà été dit reformulé autrement. Dans une longue conversation, ce remplissage est renvoyé avec chaque nouveau message, et il entame votre quota encore et encore. J'ai écrit Tokstretch pour m'en débarrasser : des instructions courtes que vous collez une fois dans les réglages de votre assistant, ou dont vous lui donnez le lien de ce dépôt en lui demandant de les appliquer, pour qu'il réponde directement et à la mesure de la question, sans perdre ni information ni avertissement. Je les ai essayées et j'ai mesuré l'effet ; les résultats sont publiés ci-dessous, chiffres à l'appui.
 
 Fonctionne avec ChatGPT, Claude, Gemini et toute IA qui accepte des instructions personnalisées.
 [English](README.md) · [العربية](README.ar.md) · Français

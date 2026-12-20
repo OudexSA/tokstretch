@@ -9,9 +9,28 @@
 Works with ChatGPT, Claude, Gemini and any AI that accepts custom instructions.
 English · [العربية](README.ar.md) · [Français](README.fr.md)
 
+[![MIT](https://img.shields.io/badge/license-MIT-49bc9e)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/OudexSA/make-it-last?style=social)](https://github.com/OudexSA/make-it-last/stargazers)
+![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20AR%20%C2%B7%20FR-5964d0)
+![Benchmark](https://img.shields.io/badge/benchmark-open%20%26%20reproducible-4455aa)
+
+**Try it in 30 seconds:** copy the Lite text below → paste it into your AI's custom instructions → ask your next question. That is the whole install.
+
 </div>
 
 ---
+
+## See the difference
+
+You ask: *"Change the meeting in my email draft from Tuesday to Thursday."*
+
+**Without the instruction**, you typically get a greeting, praise for the draft, the entire email re-sent, a summary of the change, and an offer to help more.
+
+**With Make It Last**, you get the changed line, and only the changed line:
+
+> The meeting moves to Thursday, same time.
+
+Same fact, no filler to re-read — and in a long chat, no filler re-processed with every following message. How much that saves in practice is measured below, including the cases where it does not help.
 
 ## The problem
 
@@ -131,6 +150,13 @@ Apps add their own hidden instructions, so app results can differ from API resul
 - Ran the benchmark on another model or app? Open a pull request with your file from `results/`.
 - Found a wording that saves more without losing facts? Open an issue with before/after answers.
 - Translations into more languages are welcome.
+- See [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https://github.com/OudexSA/make-it-last/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+
+If this saved you reading time, a ⭐ helps other people find it.
+
+## Also by the same author
+
+**[SkillVeriq](https://github.com/OudexSA/skillveriq)** — turn any Git repository into a verified agent skill for Claude Code, Codex, Cursor and Gemini CLI, with every example checked against the source.
 
 ## License
 

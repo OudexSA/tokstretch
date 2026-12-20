@@ -1,10 +1,10 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="Tokstretch — collez une fois, coupez le remplissage, étirez votre limite d'utilisation" width="100%">
+
 # Tokstretch
 
-**Un seul copier-coller. Moins de remplissage dans chaque réponse d'IA. Mesuré, avec les limites affichées.**
-
-Vous touchez votre limite d'utilisation ? Collez ces instructions une fois et votre quota dure plus longtemps — c'est l'idée derrière le nom.
+« Vous avez atteint votre limite d'utilisation. Revenez dans quelques heures. » Si ce message vous exaspère, le problème ne vient pas de vos questions, mais de la longueur des réponses : dans une conversation de 10 messages, le remplissage de chaque réponse est renvoyé 45 fois, et c'est pour cela que votre quota s'épuise si vite. Tokstretch coupe le remplissage à la source, avec des instructions que vous collez une fois puis oubliez : chaque réponse est à la mesure de la question, sans salutation, sans répétition, sans résumé final, et sans perdre ni information ni avertissement. Les résultats sont mesurés et publiés, y compris là où il n'aide pas.
 
 Fonctionne avec ChatGPT, Claude, Gemini et toute IA qui accepte des instructions personnalisées.
 [English](README.md) · [العربية](README.ar.md) · Français

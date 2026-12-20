@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Tokstretch — One paste. Less filler in every AI answer." width="100%">
+<img src="assets/banner.svg" alt="Tokstretch — paste once, cut the filler, stretch your usage limit" width="100%">
 
 # Tokstretch
 
-**One paste. Less filler in every AI answer. Measured, with the trade-offs shown.**
-
-Hitting your usage limit? Paste these instructions once and your quota stretches further — that is the whole idea behind the name.
+“You've hit your usage limit. Come back in a few hours.” If you're sick of that message, the problem isn't your questions — it's the length of the answers: in a 10-message chat, the filler in every reply is resent 45 times, which is why your quota runs dry so fast. Tokstretch cuts the filler at the source with one set of instructions you paste once and forget, so every answer matches the size of the question: no greeting, no restating, no closing summary, and no fact or warning dropped. The results are measured and published, including where it doesn't help.
 
 Works with ChatGPT, Claude, Gemini and any AI that accepts custom instructions.
 English · [العربية](README.ar.md) · [Français](README.fr.md)

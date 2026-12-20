@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make It Last benchmark.
+"""Tokstretch benchmark.
 
 Asks the same prompts three ways - no instruction (baseline), the Lite
 instruction and the Full instruction - and measures:

@@ -1,4 +1,4 @@
-# Make It Last — Français
+# Tokstretch — Français
 
 Deux versions. Les instructions personnalisées sont envoyées avec chaque message : une instruction plus courte coûte moins sur les questions simples. Le test mesure les deux ; choisissez celle qui économise le plus selon votre usage.
 

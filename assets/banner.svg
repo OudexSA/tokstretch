@@ -2,9 +2,9 @@
   <rect width="1280" height="640" fill="#0d1117"/>
   <rect x="0" y="0" width="1280" height="8" fill="#2ea043"/>
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="90" y="215" font-size="96" font-weight="700" fill="#f0f6fc">Make It Last</text>
+    <text x="90" y="215" font-size="96" font-weight="700" fill="#f0f6fc">Tokstretch</text>
     <text x="94" y="285" font-size="38" fill="#8b949e">One paste. Less filler in every AI answer.</text>
-    <text x="94" y="340" font-size="30" fill="#8b949e">Measured, with the trade-offs shown.</text>
+    <text x="94" y="340" font-size="30" fill="#8b949e">Paste once. Stretch your usage limit.</text>
   </g>
   <g font-family="Consolas, monospace" font-size="27">
     <rect x="90" y="410" width="1100" height="130" rx="14" fill="#161b22" stroke="#30363d"/>

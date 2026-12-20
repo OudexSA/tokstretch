@@ -1,16 +1,18 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Make It Last — One paste. Less filler in every AI answer." width="100%">
+<img src="assets/banner.svg" alt="Tokstretch — One paste. Less filler in every AI answer." width="100%">
 
-# Make It Last
+# Tokstretch
 
 **One paste. Less filler in every AI answer. Measured, with the trade-offs shown.**
+
+Hitting your usage limit? Paste these instructions once and your quota stretches further — that is the whole idea behind the name.
 
 Works with ChatGPT, Claude, Gemini and any AI that accepts custom instructions.
 English · [العربية](README.ar.md) · [Français](README.fr.md)
 
 [![MIT](https://img.shields.io/badge/license-MIT-49bc9e)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/OudexSA/make-it-last?style=social)](https://github.com/OudexSA/make-it-last/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/OudexSA/tokstretch?style=social)](https://github.com/OudexSA/tokstretch/stargazers)
 ![Languages](https://img.shields.io/badge/languages-EN%20%C2%B7%20AR%20%C2%B7%20FR-5964d0)
 ![Benchmark](https://img.shields.io/badge/benchmark-open%20%26%20reproducible-4455aa)
 
@@ -26,7 +28,7 @@ You ask: *"Change the meeting in my email draft from Tuesday to Thursday."*
 
 **Without the instruction**, you typically get a greeting, praise for the draft, the entire email re-sent, a summary of the change, and an offer to help more.
 
-**With Make It Last**, you get the changed line, and only the changed line:
+**With Tokstretch**, you get the changed line, and only the changed line:
 
 > The meeting moves to Thursday, same time.
 
@@ -57,7 +59,7 @@ Menu names change between app versions; look for these settings.
 | App | Where |
 |---|---|
 | **ChatGPT** | Settings → Personalization → Custom instructions |
-| **Claude** | Settings → your profile preferences. Or zip the [`skill/make-it-last/`](skill/make-it-last/) folder and upload it as a skill |
+| **Claude** | Settings → your profile preferences. Or zip the [`skill/tokstretch/`](skill/tokstretch/) folder and upload it as a skill |
 | **Gemini** | Create a Gem and paste the text as its instructions |
 | **Any other AI** | Paste it at the start of a chat |
 
@@ -150,7 +152,7 @@ Apps add their own hidden instructions, so app results can differ from API resul
 - Ran the benchmark on another model or app? Open a pull request with your file from `results/`.
 - Found a wording that saves more without losing facts? Open an issue with before/after answers.
 - Translations into more languages are welcome.
-- See [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https://github.com/OudexSA/make-it-last/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+- See [CONTRIBUTING.md](CONTRIBUTING.md) and the [good first issues](https://github.com/OudexSA/tokstretch/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
 
 If this saved you reading time, a ⭐ helps other people find it.
 

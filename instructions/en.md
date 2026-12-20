@@ -1,4 +1,4 @@
-# Make It Last — English
+# Tokstretch — English
 
 Two versions. Custom instructions are sent with every message, so a shorter instruction costs less on simple questions. The benchmark tests both; pick the one that saves more for the way you use AI.
 

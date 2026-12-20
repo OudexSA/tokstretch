@@ -1,8 +1,10 @@
 <div align="center">
 
-# Make It Last
+# Tokstretch
 
 **Un seul copier-coller. Moins de remplissage dans chaque réponse d'IA. Mesuré, avec les limites affichées.**
+
+Vous touchez votre limite d'utilisation ? Collez ces instructions une fois et votre quota dure plus longtemps — c'est l'idée derrière le nom.
 
 Fonctionne avec ChatGPT, Claude, Gemini et toute IA qui accepte des instructions personnalisées.
 [English](README.md) · [العربية](README.ar.md) · Français
@@ -34,7 +36,7 @@ Les noms des menus changent selon les versions ; cherchez ces réglages.
 | Application | Où |
 |---|---|
 | **ChatGPT** | Paramètres → Personnalisation → Instructions personnalisées |
-| **Claude** | Paramètres → préférences de votre profil. Ou importez [`skill/make-it-last/`](skill/make-it-last/) comme compétence |
+| **Claude** | Paramètres → préférences de votre profil. Ou importez [`skill/tokstretch/`](skill/tokstretch/) comme compétence |
 | **Gemini** | Créez un Gem et collez le texte dans ses instructions |
 | **Toute autre IA** | Collez-la au début de la conversation |
 
